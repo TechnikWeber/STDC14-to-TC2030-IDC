@@ -4,6 +4,7 @@
   <img alt="For STLINK-V3" src="https://img.shields.io/badge/for-STLINK--V3MINIE-blue">
   <img alt="PCB: KiCad" src="https://img.shields.io/badge/PCB-KiCad-informational">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 A tiny adapter PCB from the 14-pin **STDC14** debug connector (1.27 mm, used by the
